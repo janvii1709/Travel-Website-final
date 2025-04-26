@@ -1,0 +1,498 @@
+.itinerary-container {
+  padding: 40px;
+  background-color: #f7f9fc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.search-section {
+  margin: 60px auto 40px;
+  max-width: 1100px;
+  padding: 0 20px;
+}
+
+.filter-card {
+  background-color: #fff4f4;
+  border-radius: 16px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* General body style */
+body {
+  background-color: #f9f9f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container for search section */
+.search-section {
+  background-color: #fff;
+  padding: 40px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+/* Filters container */
+.search-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+/* Individual filter group */
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 240px;
+  margin-bottom: 20px;
+}
+
+/* Label for input fields */
+.filter-group label {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* Input and Select fields */
+.input-field,
+.select-field {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  background-color: #f8f8f8;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  transition: border 0.3s ease;
+}
+
+/* Input text style */
+.input-field input,
+.select-field select {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Focus styles for input and select fields */
+.input-field input:focus,
+.select-field select:focus {
+  border-color: #e20000;
+  box-shadow: 0 0 5px rgba(226, 0, 0, 0.3);
+}
+
+/* Search button style */
+.search-btn {
+  background-color: #e20000;
+  color: white;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Search button hover effect */
+.search-btn:hover {
+  background-color: #b60000;
+  transform: scale(1.05);
+}
+
+/* Package Cards Grid */
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 20px 0;
+}
+
+/* Individual package card */
+.package-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect on package card */
+.package-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Package image */
+.card-media img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Compare Button */
+.compare-btn {
+  background: rgba(0, 0, 0, 0.3);
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Hover effect on compare button */
+.compare-btn:hover {
+  background: #e20000;
+}
+
+/* Package content styles */
+.card-content {
+  padding: 20px;
+}
+
+.package-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #444;
+}
+
+.package-meta {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.duration,
+.seller {
+  font-size: 14px;
+  color: #777;
+}
+
+.destinations {
+  font-size: 15px;
+  color: #444;
+  margin: 10px 0;
+}
+
+.inclusions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.inclusion-pill {
+  background-color: #e20000;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* Price section */
+.price-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.price-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #e20000;
+}
+
+.price-note {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Call-to-action button */
+.cta-btn {
+  background-color: #e20000;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #b60000;
+}
+
+.filter-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.input-field,
+.select-field {
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.package-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-media {
+  position: relative;
+}
+
+.card-media img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.compare-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.compare-icon {
+  width: 20px;
+  height: 20px;
+  fill: #333;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.package-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.package-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.destinations {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.inclusions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.inclusion-pill {
+  background-color: #e0f0ff;
+  color: #007bff;
+  padding: 6px 10px;
+  border-radius: 16px;
+  font-size: 12px;
+}
+
+.price-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-block .price {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.price-note {
+  display: block;
+  font-size: 12px;
+  color: #888;
+}
+
+.cta-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #1e7e34;
+}
+
+.package-details {
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.package-detail-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.package-detail-header h2 {
+  font-size: 32px;
+  color: #444;
+  font-weight: 700;
+}
+
+.package-detail-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.package-detail-body img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.package-detail-body p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.detail-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.detail-price .price {
+  color: #e20000;
+}
+
+.inclusions {
+  margin-top: 30px;
+}
+
+.inclusions h3 {
+  font-size: 22px;
+  color: #444;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.inclusions ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.inclusions ul li {
+  font-size: 16px;
+  color: #555;
+}
+
+.back-btn {
+  background-color: #e20000;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: fit-content;
+  margin: 20px auto;
+  display: block;
+}
+
+.back-btn:hover {
+  background-color: #b60000;
+}
+
+.book-now-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: fit-content;
+  margin: 20px auto;
+  display: block;
+}
+
+.book-now-btn:hover {
+  background-color: #1e7e34;
+}
